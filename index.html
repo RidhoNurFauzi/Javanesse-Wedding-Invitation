@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Undangan Pernikahan Habib &amp; Adiba</title>
+    <meta name="description" content="Undangan pernikahan digital interaktif Habib &amp; Adiba bernuansa adat Jawa dusty blue dan champagne gold." />
+    <meta property="og:title" content="Undangan Pernikahan Habib &amp; Adiba" />
+    <meta property="og:description" content="Minggu, 22 November 2026 — Sportorium UMY, Daerah Istimewa Yogyakarta." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#4d6988" />
+
+    <!-- Google Fonts: Script Calligraphy + Editorial Serif + Clean Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Pure Vanilla CSS (disimpan di /public/style.css agar dapat langsung diakses tanpa framework/bundler) -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="anim.css" />
+  </head>
+  <body class="is-locked">
+    <!--
+      ========================================================================
+      PANDUAN PENGGANTIAN ASET GAMBAR / GIF / VIDEO:
+      Cari komentar "[ASET #" (Ctrl+F) untuk mengganti setiap file dengan aset
+      PNG transparan, JPG, WebP animasi, GIF, atau MP4 milik Anda sendiri.
+      Cukup ganti nilai src="..." pada tag <img> terkait.
+      ========================================================================
+    -->
+
+    <!-- Latar belakang desktop lembut bernuansa dusty blue & krem -->
+    <div class="desktop-backdrop" aria-hidden="true"></div>
+
+    <!-- Kontainer Utama Mobile-First (Maks. 480px di tengah layar desktop) -->
+    <main class="invitation-shell" id="invitation-shell">
+
+      <!-- Audio custom opsional: Ganti src dengan file MP3 Anda sendiri bila diinginkan.
+           Jika dikosongkan, sistem otomatis memutar alunan pentatonis lembut via Web Audio API. -->
+      <audio id="bg-music" loop preload="none">
+        <!-- <source src="assets/musik-jawa.mp3" type="audio/mpeg" /> -->
+      </audio>
+
+      <!-- ============================================================
+           0. COVER / HALAMAN PEMBUKA (Meniru 00:00 - 00:02)
+           ============================================================ -->
+      <section class="cover-overlay" id="cover-overlay" aria-label="Halaman Pembuka Undangan">
+        <!-- [ASET #01 - COVER BACKGROUND]
+             Ganti dengan foto pintu gebyok / foto prewedding cover Anda (rasio 9:16, JPG/WebP/PNG) -->
+        <img
+          src="assets/images/cover_gebyok_backdrop_1798700306593.jpg"
+          alt="Latar pintu gebyok Jawa undangan Habib dan Adiba"
+          class="cover-photo js-photo"
+          data-asset="ASET-01-COVER-BG"
+          data-fallback-label="Habib & Adiba"
+          referrerpolicy="no-referrer"
+        />
+        <div class="cover-scrim" aria-hidden="true"></div>
+        <div class="cover-frame" aria-hidden="true"></div>
+
+        <button
+          type="button"
+          class="cover-mute-btn"
+          id="cover-mute-btn"
+          aria-label="Matikan atau nyalakan musik"
+          title="Kontrol Musik"
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" fill="currentColor" />
+            <path class="sound-wave" d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path class="sound-mute-slash" d="M23 9l-6 6M17 9l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <div class="cover-content">
+          <p class="cover-kicker">The Wedding Of</p>
+          <h1 class="cover-names">Habib &amp; Adiba</h1>
+
+          <div class="cover-guest">
+            <p class="cover-dear">Dear,</p>
+            <p class="cover-guest-name" id="guest-name">Nama Tamu</p>
+          </div>
+
+          <button type="button" class="btn-open" id="btn-open">
+            <span>Buka Undangan</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           1. OPENING SCENE: Gunungan Wayang -> Air Terjun -> Arch Save The Date (Meniru 00:03 - 00:11)
+           ============================================================ -->
+      <section class="hero-scene paper-bg" id="home" aria-label="Pembukaan Adat Jawa dan Save The Date">
+        <!-- Lapisan Air Terjun / Video Loop -->
+        <div class="waterfall-stage" aria-hidden="true">
+          <!-- [ASET #02 - WATERFALL / BACKGROUND ANIMASI]
+               Saat ini menggunakan ilustrasi statis watercolor dengan efek gerak zoom halus.
+               Untuk hasil persis video (air mengalir + kupu-kupu), Anda bisa ganti <img> di bawah
+               dengan file GIF / WebP animasi, atau ganti dengan:
+               <video class="waterfall-asset" autoplay loop muted playsinline>
+                 <source src="assets/air-terjun-animasi.mp4" type="video/mp4" />
+               </video> -->
+          <img
+            src="assets/images/watercolor_waterfall_bg.jpeg"
+            alt=""
+            class="waterfall-asset js-photo"
+            data-asset="ASET-02-WATERFALL-BG"
+            data-fallback-label="Latar Air Terjun"
+            referrerpolicy="no-referrer"
+          />
+          <div class="waterfall-mist-sheen"></div>
+
+          <!-- Kupu-kupu melayang melintasi air terjun (meniru 00:07 - 00:08).
+               Ganti dengan <img> GIF kupu-kupu transparan Anda bila diinginkan. -->
+          <svg class="hero-butterfly bf-one" viewBox="-26 -20 52 42" aria-hidden="true">
+            <g class="bf-wing bf-wing-l">
+              <path d="M0 0 C-10 -14, -22 -12, -18 2 C-15 10, -6 10, 0 4 Z" fill="#c9ab71" />
+              <path d="M0 2 C-12 6, -14 16, -6 17 C-1 17, 0 10, 0 4 Z" fill="#466280" />
+              <circle cx="-10" cy="-3" r="2" fill="#f7f1e3" fill-opacity="0.85" />
+            </g>
+            <g class="bf-wing bf-wing-r">
+              <path d="M0 0 C10 -14, 22 -12, 18 2 C15 10, 6 10, 0 4 Z" fill="#c9ab71" />
+              <path d="M0 2 C12 6, 14 16, 6 17 C1 17, 0 10, 0 4 Z" fill="#466280" />
+              <circle cx="10" cy="-3" r="2" fill="#f7f1e3" fill-opacity="0.85" />
+            </g>
+            <ellipse cx="0" cy="4" rx="1.2" ry="7" fill="#2d3b4b" />
+          </svg>
+          <svg class="hero-butterfly bf-two" viewBox="-26 -20 52 42" aria-hidden="true">
+            <g class="bf-wing bf-wing-l">
+              <path d="M0 0 C-10 -14, -22 -12, -18 2 C-15 10, -6 10, 0 4 Z" fill="#c9ab71" />
+              <path d="M0 2 C-12 6, -14 16, -6 17 C-1 17, 0 10, 0 4 Z" fill="#466280" />
+              <circle cx="-10" cy="-3" r="2" fill="#f7f1e3" fill-opacity="0.85" />
+            </g>
+            <g class="bf-wing bf-wing-r">
+              <path d="M0 0 C10 -14, 22 -12, 18 2 C15 10, 6 10, 0 4 Z" fill="#c9ab71" />
+              <path d="M0 2 C12 6, 14 16, 6 17 C1 17, 0 10, 0 4 Z" fill="#466280" />
+              <circle cx="10" cy="-3" r="2" fill="#f7f1e3" fill-opacity="0.85" />
+            </g>
+            <ellipse cx="0" cy="4" rx="1.2" ry="7" fill="#2d3b4b" />
+          </svg>
+        </div>
+
+        <!-- Bingkai Oval Save The Date (Muncul setelah animasi Gunungan terbuka) -->
+        <div class="hero-oval-card" id="hero-oval-card">
+          <!-- [ASET #05 - BINGKAI OVAL BUNGA]
+               Ganti dengan PNG transparan bingkai oval floral emas milik Anda (rasio 3:4).
+               Jika sudah memakai PNG transparan, hapus class "asset-blend". -->
+          <img
+            src="assets/images/save_date_floral.jpeg"
+            alt=""
+            class="oval-frame-asset asset-blend"
+            data-asset="ASET-05-OVAL-FRAME"
+            aria-hidden="true"
+            referrerpolicy="no-referrer"
+          />
+
+          <div class="hero-oval-inner">
+            <p class="hero-oval-kicker">The Wedding of</p>
+            <h2 class="hero-oval-names script-title">Habib &amp; Adiba</h2>
+            <p class="hero-oval-date">22. 11. 2026</p>
+            <button type="button" class="btn-slate-pill" id="btn-save-date">
+              Save The Date
+            </button>
+          </div>
+        </div>
+
+        <!-- [ASET #04 - RANTING POHON EMAS HALAMAN PERTAMA]
+             Posisi pojok kiri & kanan atas mengarah ke nama "Habib & Adiba",
+             tetap bergoyang tertiup angin di halaman pertama -->
+        <img
+          src="assets/images/golden_tree_branch.png"
+          alt=""
+          class="hero-corner-tree hct-left"
+          data-asset="ASET-04-GOLDEN-TREE"
+          aria-hidden="true"
+          referrerpolicy="no-referrer"
+        />
+        <img
+          src="assets/images/golden_tree_branch.png"
+          alt=""
+          class="hero-corner-tree hct-right"
+          data-asset="ASET-04-GOLDEN-TREE"
+          aria-hidden="true"
+          referrerpolicy="no-referrer"
+        />
+
+        <!-- Lapisan Pintu Gunungan Wayang (Animasi Pembuka: Membesar & Memudar) -->
+        <div class="gunungan-stage paper-bg" id="gunungan-stage" aria-hidden="true">
+          <!-- [ASET #04 - RANTING POHON EMAS]
+               Ganti dengan PNG transparan ranting/pohon emas Anda (rasio 1:1). -->
+          <img
+            src="assets/images/golden_tree_branch.png"
+            alt=""
+            class="tree-asset tree-right"
+            data-asset="ASET-04-GOLDEN-TREE"
+            referrerpolicy="no-referrer"
+          />
+          <img
+            src="assets/images/golden_tree_branch.png"
+            alt=""
+            class="tree-asset tree-left"
+            data-asset="ASET-04-GOLDEN-TREE"
+            referrerpolicy="no-referrer"
+          />
+
+          <!-- [ASET #03 - GUNUNGAN WAYANG]
+               Ganti dengan file PNG transparan / WebP Gunungan Wayang batik Anda (rasio 3:4).
+               Jika sudah memakai PNG transparan, hapus class "asset-blend". -->
+          <div class="gunungan-wrap">
+            <!-- Jendela portal air terjun di dalam siluet Gunungan (meniru 00:04 - 00:05) -->
+            <div class="gunungan-portal-window" aria-hidden="true">
+              <img
+                src="assets/images/watercolor_waterfall_bg.jpeg"
+                alt=""
+                class="gunungan-portal-img"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+
+            <img
+              src="assets/images/gunungan_wayang.jpeg"
+              alt=""
+              class="gunungan-asset asset-blend"
+              data-asset="ASET-03-GUNUNGAN-WAYANG"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+
+          <!-- [ASET #06 - BUNGA SUDUT BAWAH PEMBUKA] -->
+          <img
+            src="assets/images/floral_corner_dusty_blue.png"
+            alt=""
+            class="gunungan-floral f-left"
+            data-asset="ASET-06-FLORAL-CORNER"
+            referrerpolicy="no-referrer"
+          />
+          <img
+            src="assets/images/floral_corner_dusty_blue.png"
+            alt=""
+            class="gunungan-floral f-right"
+            data-asset="ASET-06-FLORAL-CORNER"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <!-- Klaster Bunga Pembingkai Bawah Hero -->
+        <div class="floral-bottom-band" aria-hidden="true">
+          <!-- [ASET #06 - BUNGA SUDUT BAWAH HERO] -->
+          <img
+            src="assets/images/floral_corner_dusty_blue.png"
+            alt=""
+            class="floral-asset f-left"
+            data-asset="ASET-06-FLORAL-CORNER"
+            referrerpolicy="no-referrer"
+          />
+          <img
+            src="assets/images/floral_corner_dusty_blue.png"
+            alt=""
+            class="floral-asset f-right"
+            data-asset="ASET-06-FLORAL-CORNER"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+      </section>
+
+      <!-- ============================================================
+           2. FOTO PREVIEW & KUTIPAN AYAT SUCI (Meniru 00:12 - 00:14)
+           ============================================================ -->
+      <section class="section quote-section paper-bg" id="quote">
+        <div class="featured-photo-frame reveal reveal-up">
+          <!-- [ASET #07 - FOTO PREVIEW PREWEDDING] Ganti dengan foto pasangan (rasio 4:3) -->
+          <img
+            src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85"
+            alt="Potret prewedding Habib dan Adiba"
+            class="featured-photo js-photo"
+            data-asset="ASET-07-FOTO-PREVIEW"
+            data-fallback-label="Habib & Adiba"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <blockquote class="quran-quote reveal reveal-up delay-1">
+          <p>
+            “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan
+            untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya,
+            dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian
+            itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”
+          </p>
+          <cite>QS. Ar-Rum : 21</cite>
+        </blockquote>
+      </section>
+
+      <!-- ============================================================
+           3. PROFIL MEMPELAI — BRIDE & GROOM (Meniru 00:14 - 00:18)
+           ============================================================ -->
+      <section class="section couple-section paper-bg has-floral-top" id="couple">
+        <!-- [ASET #06 - ORNAMEN BUNGA SUDUT ATAS] -->
+        <img
+          src="assets/images/floral_corner_dusty_blue.png"
+          alt=""
+          class="section-floral corner-tl"
+          data-asset="ASET-06-FLORAL-CORNER"
+          aria-hidden="true"
+          referrerpolicy="no-referrer"
+        />
+        <img
+          src="assets/images/floral_corner_dusty_blue.png"
+          alt=""
+          class="section-floral corner-tr"
+          data-asset="ASET-06-FLORAL-CORNER"
+          aria-hidden="true"
+          referrerpolicy="no-referrer"
+        />
+
+        <header class="section-header reveal reveal-up">
+          <h2 class="script-heading">Bride &amp; Groom</h2>
+          <p class="section-lead">
+            Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i serta kerabat
+            sekalian untuk menghadiri acara pernikahan kami :
+          </p>
+        </header>
+
+        <!-- Mempelai Wanita -->
+        <article class="person-card reveal reveal-up delay-1">
+          <div class="person-avatar-ring">
+            <!-- [ASET #08 - FOTO MEMPELAI WANITA] Ganti dengan foto close-up mempelai wanita (rasio 1:1) -->
+            <img
+              src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=85"
+              alt="Adiba Putri Syakilla"
+              class="person-avatar js-photo"
+              data-asset="ASET-08-FOTO-WANITA"
+              data-fallback-label="Adiba"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <h3 class="person-nick script-title">Adiba</h3>
+          <p class="person-full">Adiba Putri Syakilla</p>
+          <p class="person-parents">Putri Ketiga dari Bapak Putra<br />&amp; Ibu Putri</p>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-circle"
+            aria-label="Instagram Adiba Putri Syakilla"
+          >
+            <svg viewBox="0 0 24 24" class="icon-svg" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" />
+            </svg>
+          </a>
+        </article>
+
+        <div class="couple-divider reveal reveal-scale" aria-hidden="true">
+          <span class="script-title divider-amp">dan</span>
+        </div>
+
+        <!-- Mempelai Pria -->
+        <article class="person-card reveal reveal-up delay-1">
+          <div class="person-avatar-ring">
+            <!-- [ASET #09 - FOTO MEMPELAI PRIA] Ganti dengan foto close-up mempelai pria (rasio 1:1) -->
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85"
+              alt="Habib Yulianto"
+              class="person-avatar js-photo"
+              data-asset="ASET-09-FOTO-PRIA"
+              data-fallback-label="Habib"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <h3 class="person-nick script-title">Habib</h3>
+          <p class="person-full">Habib Yulianto</p>
+          <p class="person-parents">Putra Ketiga dari Bapak Putra<br />&amp; Ibu Putri</p>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-circle"
+            aria-label="Instagram Habib Yulianto"
+          >
+            <svg viewBox="0 0 24 24" class="icon-svg" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" />
+            </svg>
+          </a>
+        </article>
+
+        <!-- [ASET #06 - ORNAMEN BUNGA SUDUT BAWAH] -->
+        <div class="floral-bottom-subtle" aria-hidden="true">
+          <img
+            src="assets/images/floral_corner_dusty_blue.png"
+            alt=""
+            class="section-floral corner-bl"
+            data-asset="ASET-06-FLORAL-CORNER"
+            referrerpolicy="no-referrer"
+          />
+          <img
+            src="assets/images/floral_corner_dusty_blue.png"
+            alt=""
+            class="section-floral corner-br"
+            data-asset="ASET-06-FLORAL-CORNER"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+      </section>
+
+      <!-- ============================================================
+           4. SAVE THE DATE & COUNTDOWN TIMER (Meniru 00:19 - 00:21)
+           ============================================================ -->
+      <section class="section countdown-section paper-bg" id="countdown">
+        <div class="countdown-banner reveal reveal-up">
+          <!-- [ASET #10 - BANNER COUNTDOWN] Ganti dengan foto landscape pasangan -->
+          <img
+            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85"
+            alt="Foto save the date Habib dan Adiba"
+            class="countdown-photo js-photo"
+            data-asset="ASET-10-FOTO-COUNTDOWN"
+            data-fallback-label="Save The Date"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="countdown-scrim" aria-hidden="true"></div>
+          <div class="countdown-overlay">
+            <h2 class="countdown-title script-title">Save The Date</h2>
+            <p class="countdown-status" id="countdown-status" aria-live="polite"></p>
+            <div class="countdown-grid" role="timer" aria-label="Hitung mundur menuju hari pernikahan">
+              <div class="countdown-box">
+                <span class="cd-num" id="cd-days">00</span>
+                <span class="cd-label">Hari</span>
+              </div>
+              <div class="countdown-box">
+                <span class="cd-num" id="cd-hours">00</span>
+                <span class="cd-label">Jam</span>
+              </div>
+              <div class="countdown-box">
+                <span class="cd-num" id="cd-minutes">00</span>
+                <span class="cd-label">Menit</span>
+              </div>
+              <div class="countdown-box">
+                <span class="cd-num" id="cd-seconds">00</span>
+                <span class="cd-label">Detik</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="countdown-intro reveal reveal-up delay-1">
+          Dengan segala kerendahan hati dan dengan ucapan Syukur atas Rahmat Allah SWT kami
+          bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami, yang
+          Insya Allah akan dilaksanakan pada :
+        </p>
+      </section>
+
+      <!-- ============================================================
+           5. DETAIL ACARA: AKAD NIKAH & RESEPSI (Meniru 00:21 - 00:24)
+           ============================================================ -->
+      <section class="section events-wrapper dusty-blue-bg" id="events">
+        <!-- Kartu Akad Nikah -->
+        <article class="parchment-card paper-bg reveal reveal-up">
+          <!-- [ASET #06 - BUNGA SUDUT KARTU ACARA] -->
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-bl" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-br" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+
+          <div class="event-card-body">
+            <h2 class="script-heading card-title">Akad Nikah</h2>
+            <p class="event-date">Minggu, 22 November 2026</p>
+            <p class="event-time">Pukul : 10.00 WIB – Selesai</p>
+
+            <div class="pin-divider" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="pin-icon">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+              </svg>
+            </div>
+
+            <p class="event-venue">Tempat: Sportorium UMY</p>
+            <p class="event-city">Daerah Istimewa Yogyakarta</p>
+
+            <a
+              href="https://maps.google.com/?q=Sportorium+UMY+Yogyakarta"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-gold-pill"
+            >
+              <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+              </svg>
+              <span>Lokasi Acara</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu Resepsi -->
+        <article class="parchment-card paper-bg reveal reveal-up delay-1">
+          <!-- [ASET #06 - BUNGA SUDUT KARTU RESEPSI] -->
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-bl" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-br" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+
+          <div class="event-card-body">
+            <h2 class="script-heading card-title">Resepsi</h2>
+            <p class="event-date">Minggu, 22 November 2026</p>
+            <p class="event-time">Pukul : 11.00 WIB – Selesai</p>
+
+            <div class="pin-divider" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="pin-icon">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+              </svg>
+            </div>
+
+            <p class="event-venue">Tempat: Sportorium UMY</p>
+            <p class="event-city">Daerah Istimewa Yogyakarta</p>
+
+            <a
+              href="https://maps.google.com/?q=Sportorium+UMY+Yogyakarta"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-gold-pill"
+            >
+              <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+              </svg>
+              <span>Lokasi Acara</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <!-- ============================================================
+           6. LOVE STORY (Meniru 00:25 - 00:28)
+           ============================================================ -->
+      <section class="section story-section paper-bg" id="story">
+        <!-- [ASET #03 - IKON GUNUNGAN KECIL DI ATAS LOVE STORY] -->
+        <div class="story-crest reveal reveal-scale" aria-hidden="true">
+          <img
+            src="assets/images/gunungan_wayang.jpeg
+            alt=""
+            class="mini-gunungan-asset asset-blend"
+            data-asset="ASET-03-GUNUNGAN-MINI"
+            referrerpolicy="no-referrer"
+          />
+          <svg class="story-bird bird-1" viewBox="0 0 24 12"><path d="M2 8 Q7 2 12 7 Q17 2 22 8" fill="none" stroke="#6c7f93" stroke-width="1.4" stroke-linecap="round" /></svg>
+          <svg class="story-bird bird-2" viewBox="0 0 24 12"><path d="M2 8 Q7 2 12 7 Q17 2 22 8" fill="none" stroke="#6c7f93" stroke-width="1.4" stroke-linecap="round" /></svg>
+        </div>
+
+        <h2 class="script-heading reveal reveal-up">Love Story</h2>
+
+        <div class="story-photo-wrap reveal reveal-up delay-1">
+          <!-- [ASET #11 - FOTO LOVE STORY] Ganti dengan foto kisah cinta pasangan -->
+          <img
+            src="https://images.unsplash.com/photo-1529634597503-139d3726fed5?auto=format&fit=crop&w=900&q=85"
+            alt="Kisah cinta Habib dan Adiba"
+            class="story-photo js-photo"
+            data-asset="ASET-11-FOTO-STORY"
+            data-fallback-label="Love Story"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+
+        <div class="story-card reveal reveal-up delay-1">
+          <article class="story-item">
+            <h3 class="story-chapter script-title">Awal Cerita</h3>
+            <p>
+              Tidak ada yang spesial dalam cerita kami. Tapi kami sangat spesial untuk satu sama
+              lain. Dan kami bersyukur, dipertemukan Allah di waktu terbaik. Kini kami menanti
+              hari istimewa kami.
+            </p>
+          </article>
+
+          <hr class="hairline-sep" />
+
+          <article class="story-item">
+            <h3 class="story-chapter script-title">Lamaran</h3>
+            <p>
+              Berawal dari teman kuliah yang bersama-sama memperjuangkan S1 Teknik Sipil, kami
+              bertemu pada tahun 2016 dan selalu bertemu untuk sesekali makan bersama, lalu
+              menjalin hubungan serius pada 11-11-2025.
+            </p>
+          </article>
+
+          <hr class="hairline-sep" />
+
+          <article class="story-item">
+            <h3 class="story-chapter script-title">Pernikahan</h3>
+            <p>
+              Kami dapat melangsungkan acara resepsi yang Insya Allah diadakan pada Minggu,
+              22 November 2026.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           7. GALERI FOTO (Meniru 00:28 - 00:32)
+           ============================================================ -->
+      <section class="section gallery-section paper-bg" id="gallery">
+        <h2 class="script-heading reveal reveal-up">Galeri Foto</h2>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- [ASET #12 - GALERI 1] Ganti dengan foto galeri vertikal (rasio 3:4) -->
+          <button type="button" class="gallery-item reveal reveal-up" data-index="0" aria-label="Perbesar foto galeri 1">
+            <img
+              src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=650&q=80"
+              alt="Momen bahagia Habib dan Adiba 1"
+              class="js-photo"
+              data-asset="ASET-12-GALERI-1"
+              data-fallback-label="Galeri 1"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </button>
+
+          <!-- [ASET #13 - GALERI 2] Ganti dengan foto galeri vertikal (rasio 3:4) -->
+          <button type="button" class="gallery-item reveal reveal-up delay-1" data-index="1" aria-label="Perbesar foto galeri 2">
+            <img
+              src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=650&q=80"
+              alt="Momen bahagia Habib dan Adiba 2"
+              class="js-photo"
+              data-asset="ASET-13-GALERI-2"
+              data-fallback-label="Galeri 2"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </button>
+
+          <!-- [ASET #14 - GALERI 3] Ganti dengan foto galeri vertikal (rasio 3:4) -->
+          <button type="button" class="gallery-item reveal reveal-up" data-index="2" aria-label="Perbesar foto galeri 3">
+            <img
+              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=650&q=80"
+              alt="Momen bahagia Habib dan Adiba 3"
+              class="js-photo"
+              data-asset="ASET-14-GALERI-3"
+              data-fallback-label="Galeri 3"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </button>
+
+          <!-- [ASET #15 - GALERI 4] Ganti dengan foto galeri vertikal (rasio 3:4) -->
+          <button type="button" class="gallery-item reveal reveal-up delay-1" data-index="3" aria-label="Perbesar foto galeri 4">
+            <img
+              src="https://images.unsplash.com/photo-1529634597503-139d3726fed5?auto=format&fit=crop&w=650&q=80"
+              alt="Momen bahagia Habib dan Adiba 4"
+              class="js-photo"
+              data-asset="ASET-15-GALERI-4"
+              data-fallback-label="Galeri 4"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </button>
+
+          <!-- [ASET #16 - GALERI 5] Ganti dengan foto galeri vertikal (rasio 3:4) -->
+          <button type="button" class="gallery-item reveal reveal-up" data-index="4" aria-label="Perbesar foto galeri 5">
+            <img
+              src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=650&q=80"
+              alt="Momen bahagia Habib dan Adiba 5"
+              class="js-photo"
+              data-asset="ASET-16-GALERI-5"
+              data-fallback-label="Galeri 5"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </button>
+
+          <!-- [ASET #17 - GALERI 6] Ganti dengan foto galeri vertikal (rasio 3:4) -->
+          <button type="button" class="gallery-item reveal reveal-up delay-1" data-index="5" aria-label="Perbesar foto galeri 6">
+            <img
+              src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=650&q=80"
+              alt="Momen bahagia Habib dan Adiba 6"
+              class="js-photo"
+              data-asset="ASET-17-GALERI-6"
+              data-fallback-label="Galeri 6"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+          </button>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           8. LIVE STREAMING (Meniru 00:33 - 00:34)
+           ============================================================ -->
+      <section class="section stream-section paper-bg" id="live-streaming">
+        <div class="stream-arch-card reveal reveal-up">
+          <h2 class="script-heading card-title">Live Streaming</h2>
+          <p class="stream-text">
+            Kami mengundang Bapak/Ibu/Saudara/i untuk menyaksikan pernikahan kami secara virtual
+            yang disiarkan langsung melalui media sosial di bawah ini :
+          </p>
+          <p class="event-date">Minggu, 22 November 2026</p>
+          <p class="event-time">Pukul : 10.00 WIB</p>
+
+          <button type="button" class="btn-gold-pill" id="btn-stream">
+            <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+              <rect x="2" y="6" width="14" height="12" rx="2.5" fill="currentColor" />
+              <path d="M17 10l5-3v10l-5-3z" fill="currentColor" />
+            </svg>
+            <span>Klik Disini</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           9. WEDDING GIFT / AMPLOP DIGITAL (Meniru 00:35 - 00:38)
+           ============================================================ -->
+      <section class="section gift-wrapper dusty-blue-bg" id="gift">
+        <div class="parchment-card paper-bg reveal reveal-up">
+          <!-- [ASET #06 - BUNGA SUDUT KARTU GIFT] -->
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-bl" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-br" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+
+          <div class="gift-card-body">
+            <h2 class="script-heading card-title">Wedding Gift</h2>
+            <p class="gift-lead">
+              Bagi Bapak/Ibu/Saudara/i yang ingin mengirimkan hadiah pernikahan dapat melalui
+              virtual account atau e-wallet di bawah ini :
+            </p>
+
+            <button
+              type="button"
+              class="btn-slate-pill"
+              id="btn-toggle-gift"
+              aria-expanded="false"
+              aria-controls="gift-panel"
+            >
+              <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true">
+                <path d="M20 7h-2.18A3 3 0 0 0 12 4.35 3 3 0 0 0 6.18 7H4a2 2 0 0 0-2 2v3h20V9a2 2 0 0 0-2-2zm-5-2a1 1 0 0 1 1 1 1 1 0 0 1-1 1h-2V6a1 1 0 0 1 2-1zM9 5a1 1 0 0 1 2 1v1H9a1 1 0 0 1 0-2zM3 14v5a2 2 0 0 0 2 2h6v-7H3zm10 7h6a2 2 0 0 0 2-2v-5h-8v7z" fill="currentColor" />
+              </svg>
+              <span>Klik Disini</span>
+            </button>
+
+            <div class="gift-panel" id="gift-panel" hidden>
+              <!-- Kartu Rekening 1: BCA -->
+              <div class="bank-card">
+                <div class="bank-card-top">
+                  <span class="bank-logo bca-logo">BCA</span>
+                </div>
+                <p class="bank-number">1234567890</p>
+                <div class="bank-card-bottom">
+                  <span class="bank-holder">HABIB YULIANTO</span>
+                  <button
+                    type="button"
+                    class="btn-copy"
+                    data-copy="1234567890"
+                    data-label="Nomor rekening BCA"
+                  >
+                    <svg viewBox="0 0 24 24" class="copy-icon" aria-hidden="true">
+                      <rect x="9" y="9" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Kartu E-Wallet 2: DANA -->
+              <div class="bank-card">
+                <div class="bank-card-top">
+                  <span class="bank-logo dana-logo">DANA</span>
+                </div>
+                <p class="bank-number">081234567890</p>
+                <div class="bank-card-bottom">
+                  <span class="bank-holder">HABIB YULIANTO</span>
+                  <button
+                    type="button"
+                    class="btn-copy"
+                    data-copy="081234567890"
+                    data-label="Nomor DANA"
+                  >
+                    <svg viewBox="0 0 24 24" class="copy-icon" aria-hidden="true">
+                      <rect x="9" y="9" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Kartu Kirim Hadiah Fisik -->
+              <div class="bank-card gift-address-card">
+                <svg viewBox="0 0 24 24" class="address-icon" aria-hidden="true">
+                  <path d="M20 7h-2.18A3 3 0 0 0 12 4.35 3 3 0 0 0 6.18 7H4a2 2 0 0 0-2 2v3h20V9a2 2 0 0 0-2-2zM3 14v5a2 2 0 0 0 2 2h6v-7H3zm10 7h6a2 2 0 0 0 2-2v-5h-8v7z" fill="currentColor" />
+                </svg>
+                <h3 class="address-title">Kirim Hadiah</h3>
+                <p class="address-line">Nama Penerima : Habib Yulianto</p>
+                <p class="address-line">No. HP : 0812-3456-7890</p>
+                <p class="address-line">Alamat : Kec. Wates, Kab. Kediri, Jawa Timur</p>
+                <button
+                  type="button"
+                  class="btn-copy btn-copy-center"
+                  data-copy="Habib Yulianto, 0812-3456-7890, Kec. Wates, Kab. Kediri, Jawa Timur"
+                  data-label="Alamat hadiah"
+                >
+                  <svg viewBox="0 0 24 24" class="copy-icon" aria-hidden="true">
+                    <rect x="9" y="9" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="2" />
+                  </svg>
+                  <span>Salin Alamat</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           10. UCAPAN SESUATU & RSVP (Meniru 00:39 - 00:41)
+           ============================================================ -->
+      <section class="section rsvp-wrapper dusty-blue-bg" id="rsvp">
+        <div class="parchment-card paper-bg reveal reveal-up">
+          <!-- [ASET #06 - BUNGA SUDUT KARTU RSVP] -->
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-bl" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+          <img src="assets/images/floral_corner_dusty_blue.png" alt="" class="card-floral c-br" data-asset="ASET-06-FLORAL-CORNER" aria-hidden="true" referrerpolicy="no-referrer" />
+
+          <div class="rsvp-card-body">
+            <h2 class="script-heading card-title">Ucapan Sesuatu</h2>
+            <p class="rsvp-lead">Berikan ucapan harapan dan do'a kepada kedua mempelai</p>
+
+            <p class="rsvp-count-label"><span id="total-comments">0</span> Comments</p>
+
+            <div class="rsvp-stats">
+              <div class="stat-tile stat-hadir">
+                <strong id="count-hadir">0</strong>
+                <span>Hadir</span>
+              </div>
+              <div class="stat-tile stat-tidak">
+                <strong id="count-tidak">0</strong>
+                <span>Tidak Hadir</span>
+              </div>
+            </div>
+
+            <form class="rsvp-form" id="rsvp-form" novalidate>
+              <label class="sr-only" for="rsvp-name">Nama</label>
+              <input
+                type="text"
+                id="rsvp-name"
+                name="name"
+                placeholder="Nama"
+                maxlength="60"
+                required
+              />
+
+              <label class="sr-only" for="rsvp-message">Ucapan</label>
+              <textarea
+                id="rsvp-message"
+                name="message"
+                placeholder="Ucapan &amp; do'a terbaik"
+                rows="3"
+                maxlength="400"
+                required
+              ></textarea>
+
+              <label class="sr-only" for="rsvp-status">Konfirmasi Kehadiran</label>
+              <select id="rsvp-status" name="status" required>
+                <option value="">Konfirmasi Kehadiran</option>
+                <option value="Hadir">Hadir</option>
+                <option value="Tidak Hadir">Tidak Hadir</option>
+              </select>
+
+              <p class="form-error" id="form-error" role="alert"></p>
+
+              <button type="submit" class="btn-submit">Kirim</button>
+            </form>
+
+            <div class="wishes-list" id="wishes-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           11. PENUTUP / CLOSING (Meniru 00:42 - 00:45)
+           ============================================================ -->
+      <section class="section closing-section dusty-blue-bg" id="closing">
+        <div class="closing-card reveal reveal-up">
+          <div class="closing-arch">
+            <!-- [ASET #18 - FOTO PENUTUP] Ganti dengan foto penutup pasangan -->
+            <img
+              src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=85"
+              alt="Foto penutup Habib dan Adiba"
+              class="closing-photo js-photo"
+              data-asset="ASET-18-FOTO-CLOSING"
+              data-fallback-label="Habib & Adiba"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            />
+            <div class="closing-fade" aria-hidden="true"></div>
+          </div>
+
+          <div class="closing-copy">
+            <p>
+              Merupakan suatu kehormatan dan kebahagiaan bagi kami, apabila Bapak/Ibu/Saudara/i
+              berkenan hadir dan memberikan doa restu. Atas kehadiran dan doa restunya, kami
+              mengucapkan terima kasih.
+            </p>
+            <p class="closing-names script-title">Habib &amp; Adiba</p>
+          </div>
+        </div>
+        <footer class="footer-note">
+          <p>Dengan penuh rasa syukur · 2026</p>
+        </footer>
+      </section>
+
+      <!-- ============================================================
+           TOMBOL MUSIK MENGAMBANG (Berputar di sudut kanan bawah)
+           ============================================================ -->
+      <button
+        type="button"
+        class="music-disc-btn"
+        id="music-disc-btn"
+        aria-label="Putar atau jeda musik latar"
+        title="Musik Latar"
+      >
+        <span class="disc-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="disc-icon">
+            <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6" />
+            <circle cx="12" cy="12" r="3" fill="currentColor" />
+            <path d="M12 3a9 9 0 0 1 6.36 2.64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </span>
+      </button>
+
+      <!-- ============================================================
+           LIGHTBOX GALERI FOTO
+           ============================================================ -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto galeri" hidden>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup galeri">&times;</button>
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Foto sebelumnya">&#8249;</button>
+        <figure class="lightbox-figure">
+          <img id="lightbox-img" src="" alt="" />
+          <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Foto berikutnya">&#8250;</button>
+      </div>
+
+      <!-- ============================================================
+           MODAL LIVE STREAMING
+           ============================================================ -->
+      <div class="info-modal" id="stream-modal" role="dialog" aria-modal="true" aria-labelledby="stream-modal-title" hidden>
+        <div class="info-modal-card paper-bg">
+          <button type="button" class="modal-close" id="stream-modal-close" aria-label="Tutup jendela">&times;</button>
+          <h3 class="script-heading modal-title" id="stream-modal-title">Live Streaming</h3>
+          <p class="modal-desc">
+            Siaran langsung akad nikah dan doa bersama akan ditayangkan pada
+            <strong>Minggu, 22 November 2026 · 10.00 WIB</strong> melalui kanal resmi keluarga.
+          </p>
+          <div class="modal-link-box">
+            <span id="stream-link-text">https://instagram.com/habib.adiba.wedding</span>
+          </div>
+          <div class="modal-actions">
+            <button
+              type="button"
+              class="btn-slate-pill"
+              id="btn-copy-stream"
+              data-copy="https://instagram.com/habib.adiba.wedding"
+              data-label="Tautan live streaming"
+            >
+              Salin Tautan
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOAST NOTIFIKASI -->
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+
+    <!-- Pure Vanilla JS (disimpan di /public/script.js tanpa library eksternal) -->
+    <script src="script.js" defer></script>
+    <script src="anim.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pernikahan Habib & Adiba",
+  "description": "Undangan pernikahan digital interaktif bernuansa adat Jawa dusty blue dan champagne gold dengan animasi gunungan wayang, countdown, amplop digital, dan RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

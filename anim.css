@@ -1,0 +1,83 @@
+/* Animasi pembuka: gerbang gunungan -> masuk portal -> air terjun -> bingkai nama
+   Muat SETELAH style.css */
+
+#gunungan-stage { background: none; }
+#gunungan-stage .gunungan-wrap { display: none; }
+
+.gate-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.gate-zoom {
+  transform-box: view-box;
+  transform-origin: 200px 390px;
+}
+
+.gate-ring { filter: drop-shadow(0 3px 5px rgba(46, 69, 95, 0.22)); }
+
+.gate-door { transition: transform 1.3s cubic-bezier(0.7, 0, 0.25, 1) 1.1s; }
+
+body.is-revealed .gate-door.left  { transform: translateX(-125px); }
+body.is-revealed .gate-door.right { transform: translateX(125px); }
+
+body.is-revealed .gate-zoom {
+  animation: gateDive 2s cubic-bezier(0.6, 0, 0.35, 1) 2.2s forwards;
+}
+
+@keyframes gateDive {
+  to { transform: scale(6.5); }
+}
+
+/* Ranting & bunga halaman gerbang ikut memudar saat kamera masuk */
+body.is-revealed .gunungan-stage { animation: gateFade 4.3s linear forwards; }
+
+@keyframes gateFade {
+  0%, 84% { opacity: 1; visibility: visible; }
+  100%    { opacity: 0; visibility: hidden; }
+}
+
+body.is-revealed #gunungan-stage .tree-asset,
+body.is-revealed #gunungan-stage .gunungan-floral {
+  opacity: 0;
+  transition: opacity 0.6s ease 2.4s, scale 0.95s var(--ease-spring) 0.18s, translate 0.9s ease 0.18s;
+}
+
+/* Air terjun: sudah ada di balik gerbang, lalu mendekat perlahan */
+.waterfall-stage {
+  opacity: 1;
+  transform: scale(1.18);
+  transition: transform 3.6s var(--ease-luxury) 1.6s;
+}
+
+.waterfall-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Jadwal elemen setelah masuk portal */
+body.is-revealed .hero-corner-tree { transition: opacity 1s ease 3.7s, translate 1.4s var(--ease-luxury) 3.7s; }
+.hero-corner-tree { translate: 0 -60px; }
+body.is-revealed .hero-corner-tree { translate: 0 0; }
+
+body.is-revealed .floral-asset { transition: opacity 0.9s ease 3.9s; }
+body.is-revealed .floral-asset.f-left {
+  animation: heroFloralPopLeft 1.1s var(--ease-spring) 3.9s both, windHeroFlowerLeft 5.1s ease-in-out 5s infinite;
+}
+body.is-revealed .floral-asset.f-right {
+  animation: heroFloralPopRight 1.1s var(--ease-spring) 4s both, windHeroFlowerRight 5.9s ease-in-out 5.1s infinite;
+}
+
+body.is-revealed .hero-butterfly { transition-delay: 4.3s; }
+
+.hero-oval-card { transform: scale(0.55); }
+body.is-revealed .hero-oval-card { transition-delay: 4.8s; }
+body.is-revealed .hero-oval-kicker { transition-delay: 5.3s; }
+body.is-revealed .hero-oval-names { transition-delay: 5.5s; }
+body.is-revealed .hero-oval-date { transition-delay: 5.7s; }
+body.is-revealed .hero-oval-inner .btn-slate-pill { transition-delay: 5.9s; }
