@@ -61,7 +61,7 @@ body.is-revealed #gunungan-stage .gunungan-floral {
 }
 
 /* Jadwal elemen setelah masuk portal */
-body.is-revealed .hero-corner-tree { transition: opacity 1s ease 3.7s, translate 1.4s var(--ease-luxury) 3.7s; }
+body.is-revealed .hero-corner-tree { transition: opacity 1s ease 4.4s, translate 1.4s var(--ease-luxury) 4.4s; }
 .hero-corner-tree { translate: 0 -60px; }
 body.is-revealed .hero-corner-tree { translate: 0 0; }
 
